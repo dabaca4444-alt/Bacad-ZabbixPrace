@@ -1,6 +1,6 @@
 # OSY: Automatická registrace Debianu 13 do Zabbixu
 
-![Virtuální server s Debianem 13 propojený se Zabbix monitoringem](Images/debian13-zabbix-agent2-hero.webp)
+![Virtuální server s Debianem 13 propojený se Zabbix monitoringem]
 
 Řešení úlohy z předmětu OSY ([osy.sposdk.cz](https://osy.sposdk.cz/)) zaměřené na automatizované nasazení virtuálního stroje s **Debianem 13** pomocí Vagrantu a automatickou registraci **Zabbix Agent 2 (8.0 LTS)** na server `enceladus.pfsense.cz`.
 
@@ -34,6 +34,15 @@
    ```bash
    vagrant up
 
+## Problémy
 
+Při dělání projektu jsem narazil na chybu 403, problém s propojením účtu a pushování repozitáře na moje repozitory, vytvořený odkazem.
+Problém mi v poslední práci už nenastal.
+
+Na stránku enceladus.pfsense.cz jsem se nedokázal přihlásit abych zkontroloval monitoring, ale při vyučovácí hodině to fungovalo. Fotky jsou starý, vyfocený z hodiny, je tam zobrazený starý název VM, bez unikátního UID, potom problém byl opravený.
+
+
+
+## Screenshoty (Staré)
 ![Host BacadVM-c630b1d7 na WEBU](Images/EnceladusFoto.png)
 ![Aktuální data v Zabbixu](Images/EnceladusFoto2.png)
