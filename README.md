@@ -14,7 +14,7 @@
 ## Postup práce a konfigurace
 
 1. **Příprava SSH klíče a Vagrantfile:**
-   - Na hostitelském počítači byl vygenerován SSH klíč (`~/.ssh/id_rsa.pub`), který Vagrant při spuštění nahraje do virtuálního stroje a přidá do `/home/vagrant/.ssh/authorized_keys`.
+   - Na hostitelském počítači byl vygenerován SSH klíč (`~/.ssh/id_rsa.pub`), který Vagrant při spuštění nahraje do virtuálního stroje a přidá do `/.ssh/authorized_keys`.
    - Jako základní obraz byl použit box `bento/debian-13` s nastaveným systémovým hostname `debian13`.
 2. **Instalace Zabbix Agent 2 (8.0 LTS):**
    - Skript `install-zabbix-agent2.sh` stáhne balíček `zabbix-release_latest_8.0+debian13_all.deb` z oficiálního repozitáře Zabbixu, aktualizuje seznam balíčků (`apt-get update`) a nainstaluje `zabbix-agent2`.
